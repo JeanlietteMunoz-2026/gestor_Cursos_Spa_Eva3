@@ -209,10 +209,14 @@ Se configuró la herramienta **SonarQube** para realizar el escaneo automático 
 
 * **Evidencia 2: Inspección de LocalStorage (DevTools)**  
   Panel de herramientas del desarrollador del navegador (`F12` -> Pestaña *Application* -> *Local Storage*), donde se observa la clave `favoriteCourses` actualizándose en tiempo real.
+
+ ![Evidencia 1 y 2](./public/img/localhost5173.png)
+
 * **Evidencia 3: Reporte de Análisis en SonarQube / SonarLint**  
   Vista del informe o panel de problemas (*Problems*) sin advertencias críticas de calidad ni fallos de seguridad.
 
- ![Evidencia 1 y 2](./public/img/localhost5173.png)
+ ![Evidencia 3](./public/img/sonarQube.png)
+ ![Evidencia 3](./public/img/sonarQube2.png)
 ---
 
 ## 8. Bitácora de Uso Responsable de Inteligencia Artificial
