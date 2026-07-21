@@ -1,0 +1,6 @@
+projectKey=gestor-cursos-react
+serverUrl=http://localhost:9000
+serverVersion=26.7.0.124771
+dashboardUrl=http://localhost:9000/dashboard?id=gestor-cursos-react
+ceTaskId=922766fd-4424-43fe-9feb-6959d23df7b2
+ceTaskUrl=http://localhost:9000/api/ce/task?id=922766fd-4424-43fe-9feb-6959d23df7b2
