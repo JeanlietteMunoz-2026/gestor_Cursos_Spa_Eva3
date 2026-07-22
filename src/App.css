@@ -139,3 +139,65 @@ body {
   border-radius: 8px;
   cursor: pointer;
 }
+
+/* Estilos para el Desafío 3: Modo Oscuro */
+body.dark-mode {
+  background: #121827;
+  color: #f3f4f6;
+}
+
+body.dark-mode .header {
+  background: #1f2937;
+  border: 1px solid #374151;
+}
+
+body.dark-mode .summary p,
+body.dark-mode .search-container,
+body.dark-mode .teacher-filter-container,
+body.dark-mode .course-card,
+body.dark-mode .message {
+  background: #1f2937;
+  color: #f3f4f6;
+  border: 1px solid #374151;
+}
+
+body.dark-mode .search-container input,
+body.dark-mode .teacher-filter-container select {
+  background: #111827;
+  color: white;
+  border: 1px solid #4b5563;
+}
+
+.teacher-filter-container {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.teacher-filter-container label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.teacher-filter-container select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.btn-theme {
+  background: #4b5563;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.btn-theme:hover {
+  background: #374151;
+}

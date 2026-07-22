@@ -219,14 +219,14 @@ Se configuró la herramienta **SonarQube** para realizar el escaneo automático 
  ![Evidencia 3](./public/img/sonarQube2.png)
 ---
 
-## 8. Bitácora de Uso Responsable de Inteligencia Artificial
+## 8. Bitácora de Uso Responsable de Inteligencia Artficial
 
 Como parte de los lineamientos del proyecto, se utilizó asistencia de Inteligencia Artificial durante las fases del desarrollo bajo las siguientes pautas de control e inspección humana:
 
 | Fase del Proyecto | Uso Dado a la IA | Proceso de Verificación y Control Humano |
 | :--- | :--- | :--- |
 | **Diseño Inicial** | Consulta de buenas prácticas para estructurar directorios en proyectos React con Vite. | Se adoptó la propuesta adaptándola a las necesidades específicas de componentes, hooks y utilidades del proyecto. |
-| **Custom Hooks** | Generación de una estructura inicial para el hook `useLocalStorage`. | Se revisó el ciclo de vida del `useEffect` y la función de inicialización perezosa de `useState` para prevenir bucles de re-renderizado. |
+| **Custom Hooks** | Generación de una estructura inicial para el hook `useLocalStorage`. | Se revisó el ciclo de vida del `useEffect` y la función de inicialización de `useState` para prevenir bucles de re-renderizado. |
 | **Seguridad XSS** | Recomendaciones sobre utilidades de sanitización en el cliente. | Se descartaron soluciones complejas innecesarias y se implementó una función limpia de reemplazo de caracteres HTML combinada con la interpolación nativa de React. |
 | **Pruebas y Análisis** | Asistencia en la redacción de la configuración `sonar-project.properties`. | Se validó la ejecución en el entorno local mediante contenedor Docker y SonarLint en el IDE. |
 
