@@ -3,7 +3,7 @@
 **Asignatura:** Desarrollo Web Front-End / Aplicaciones de Página Única (SPA)  
 **Proyecto:** Gestor de Cursos Dinámico y Seguro  
 **Fecha de Entrega:** 21 de julio de 2026  
-**Integrante:** Jeanliette Muñoz Alegría / Equipo de Desarrollo  
+**Integrante:** Jeanliette Muñoz Alegría / Eva3 / Programación Front End
 
 ---
 
