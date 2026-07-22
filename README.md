@@ -218,8 +218,47 @@ Se configuró la herramienta **SonarQube** para realizar el escaneo automático 
  ![Evidencia 3](./public/img/sonarQube.png)
  ![Evidencia 3](./public/img/sonarQube2.png)
 ---
+## PARTE 8 — Desafíos opcionales (para subir nivel, no obligatorios en la pauta base)
 
-## 8. Bitácora de Uso Responsable de Inteligencia Artficial
+Si te sobra tiempo y quieres reforzar tu evaluación con extras:
+
+- **Desafío 1 — Filtro por docente:** agrega un `<select>` que filtre `filteredCourses` también por `teacherId`.
+![Evidencia ](./public/img/Desafio1.png)
+
+
+- **Desafío 2 — Contador por favoritos:** muestra cuántos favoritos tiene cada docente (puedes agrupar `favorites` con `reduce`).
+![Evidencia ](./public/img/Desafio2.png)
+
+
+- **Desafío 3 — Modo oscuro:** un botón que alterne una clase `dark` en `<main>` y guarde la preferencia con tu hook `useLocalStorage`.
+![Evidencia ](./public/img/Desafio3.png)
+
+
+- **Desafío 4 — Versión con fetch:** crea `getCoursesWithFetch` en `courseService.js` como alternativa a axios:
+![Evidencia ](./public/img/Desafio4.png)
+
+
+
+```javascript
+export const getCoursesWithFetch = async () => {
+  const response = await fetch(API_URL);
+
+  if (!response.ok) {
+    throw new Error("Error al consumir la API.");
+  }
+
+  const data = await response.json();
+
+  return data.map((item) => ({
+    id: item.id,
+    title: item.title,
+    description: item.body,
+    teacherId: item.userId,
+  }));
+};
+```
+
+## 9. Bitácora de Uso Responsable de Inteligencia Artficial
 
 Como parte de los lineamientos del proyecto, se utilizó asistencia de Inteligencia Artificial durante las fases del desarrollo bajo las siguientes pautas de control e inspección humana:
 
@@ -232,7 +271,7 @@ Como parte de los lineamientos del proyecto, se utilizó asistencia de Inteligen
 
 ---
 
-## 9. Conclusión
+## 10. Conclusión
 
 El proyecto logró cumplir satisfactoriamente con todos los objetivos planteados. Se construyó una **Single Page Application (SPA)** moderna, rápida y responsiva utilizando **React** y **Vite**, que integra el consumo asíncrono de APIs con **Axios**, maneja la persistencia de datos mediante un **Custom Hook** de LocalStorage y protege la experiencia del usuario aplicando controles de seguridad frente a ataques XSS.
 
