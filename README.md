@@ -230,7 +230,7 @@ Si te sobra tiempo y quieres reforzar tu evaluación con extras:
 ![Evidencia ](./public/img/Desafio2.png)
 
 
-- **Desafío 3 — Modo oscuro:** un botón que alterne una clase `dark` en `<main>` y guarde la preferencia con tu hook `useLocalStorage`.
+- **Desafío 3 — Modo oscuro:** un botón que alterne una clase `dark` en `git<main>` y guarde la preferencia con tu hook `useLocalStorage`.
 ![Evidencia ](./public/img/Desafio3.png)
 
 
